@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prediction Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='result.css') }}">
+</head>
+<body>
+    <h1>Prediction Result</h1>
+    <p>Predicted Probability of Success: {{ probability * 100 | round(2) }}%</p>
+    <p>
+        For more resources, please visit 
+        <a href="http://www.liftwomen.com" target="_blank">www.liftwomen.com</a>.
+    </p>
+    <a href="/">Back to Home</a>
+</body>
+</html>
